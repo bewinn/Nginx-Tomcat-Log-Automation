@@ -1,0 +1,20 @@
+[Unit]
+Description=Tomcat Application
+After=network.target
+
+[Service]
+Type=forking
+User=tomcat2
+Group=tomcat2
+WorkingDirectory=/opt/tomcatapp2
+ExecStart=/opt/tomcat/bin/startup.sh
+ExecStop=/opt/tomcat/bin/shutdown.sh
+Restart=on-failure
+RestartSec=5
+Environment=CATALINA_PID=/opt/tomcatapp2/temp/tomcat.pid
+PIDFile=/opt/tomcatapp2/temp/tomcat.pid
+Environment=CATALINA_HOME=/opt/tomcat
+Environment=CATALINA_BASE=/opt/tomcatapp2
+Environment=JAVA_HOME=/usr/lib/jvm/jre
+[Install]
+WantedBy=multi-user.target
