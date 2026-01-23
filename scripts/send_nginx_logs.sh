@@ -1,6 +1,6 @@
 
 LOG_SOURCE="/var/log/nginx/access.log"
-DEST_SERVER="bucsaarmand@IP_STORAGE_SERVER"  # IP-ul serverului tău de Storage
+DEST_SERVER="bucsaarmand@IP_STORAGE_SERVER"  # IP-ul serverului Storage
 DEST_PATH="/home/bucsaarmand/nginx_logs_archive"
 TIMESTAMP=$(date +%Y-%m-%d_%H-%M-%S)
 
